@@ -5,7 +5,29 @@
     <link>https://snabi.jp/facility/18541/blog_articles</link>
     <description>未来のかたち 本町第2校 の最新ブログ記事</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 08 Dec 2026 22:43:13 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 08:20:18 GMT</lastBuildDate>
+    <item>
+      <title>🎄 生成AIでクリスマスパーティーのお知らせPOPを作ってみよう！</title>
+      <link>https://snabi.jp/facility/18541/blog_articles/849740</link>
+      <guid isPermaLink="true">https://snabi.jp/facility/18541/blog_articles/849740</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description>みなさん、こんにちは。未来のかたち本町第2校です。
+
+当事業所では、12月25日（金）にクリスマスパーティーを開催する予定です！
+
+今回は、みんなでクレープを焼いて楽しむクリスマスパーティーです。そこで、事業所内に掲示するお知らせのPOPを、グループワークで作成することにしました。
+
+🎨 生成AIを使ってPOP作りに挑戦！
+
+POP作りと聞くと、デザインの学習をしている方にとっては、比較的取り組みやすい内容かもしれません。一方で、プログラミングやMOSの学習をしている方にとっては、普段あまり経験することのないテーマだったのではないでしょうか。
+
+そこで今回は、ChatGPTやGeminiといった生成AIを活用して、POPに使用する画像を作成することにしました。
+
+まずは、進行役のスタッフが考えたプロンプトを使って画像を生成しました。
+
+プロンプトとは、生成AIに対して与える指示や命令…</description>
+      <media:content url="https://snabi.jp/uploads/blog_article_picture/202612/09/e2c589a9-0e7b-49a6-9700-4727c9c56be7.jpg" medium="image"/>
+    </item>
     <item>
       <title>就労移行支援の見学って、何をするの？ 初めての見学・体験について</title>
       <link>https://snabi.jp/facility/18541/blog_articles/778887</link>
@@ -108,32 +130,6 @@
 
 もちろん、困っている利用者さんを支援することは大切です。しかし、ここで私たちが考えなければならないのは、現在行っている学習が、単に課題を終わらせるためのも…</description>
       <media:content url="https://snabi.jp/uploads/blog_article_picture/202612/02/ea5447a9-6b16-43c5-b19e-31176b39142c.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>🌱 自分では気づいていない自分を知ることも、自己分析です</title>
-      <link>https://snabi.jp/facility/18541/blog_articles/842461</link>
-      <guid isPermaLink="true">https://snabi.jp/facility/18541/blog_articles/842461</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <description>みなさん、こんにちは。未来のかたち本町第2校です。
-
-就職活動では、面接で自分の長所や短所、ストレスを感じること、仕事に対する考え方などを質問されることがあります。
-
-こうした質問に答えるためには、自分自身を理解しておくことが大切です。
-
-しかし、自己分析を進める中で、こんな悩みを抱える方もいらっしゃいます。
-
-「自分の短所がわからない」
-「ストレスになることが思い浮かばない」
-「自分の内面的なことを聞かれても、どう答えたらいいのかわからない」
-
-実際に面接練習を行っていても、答えを準備したつもりなのに、少し質問を深掘りされると、話の内容がうまくつながらなくなってしまうことがあります。
-
-その原因の一つとして、自己分析が十分にできていないことが考えられます。
-
-🔍 自覚していることだけが、自分のすべてではありません
-
-自己分析というと、自分の長所や短所を紙に書き出したり、性格診断を受…</description>
-      <media:content url="https://snabi.jp/uploads/blog_article_picture/202612/02/ba2929b7-6bc4-488d-99ab-bc32675ab259.jpg" medium="image"/>
     </item>
   </channel>
 </rss>
